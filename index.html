@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Survey Form</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1 id="title">Survey Form</h1>
+    <p id="description">Please fill out this form with the required information</p>
+    <form id="survey-form">
+      <fieldset>
+        <label for="name-label" id="name-label">Enter your Name: <input id="name" name="name-label" type="text" placeholder="Name" required /></label>
+        <label for="email-label" id="email-label">Enter your Email: <input id="email" name="email-label" type="email" placeholder="name@mail.com" required /></label>
+        <label for="number-label" id="number-label">Enter your age(years): <input id="number" name="number-label" type="number" min="13" max="120" placeholder="18" required /></label>
+        <label for="dropdown">Your Current Role?
+          <select id="dropdown" name="dropdown">
+            <option value="1">Student</option>
+            <option value="2">Full-time Job</option>
+          </select>
+        </label>
+      </fieldset>
+      <fieldset>
+        <legend>Recommend</legend>
+        <label for="yes"><input id="yes" name="radio" type="radio" value="yes" checked />Definitely</label>
+        <label for="no"><input id="no" name="radio" type="radio" value="no" />Not sure</label>
+      </fieldset>
+      <fieldset>
+        <legend>Skills</legend>
+        <label for="web-devloper"><input id="web-devloper" name="checkbox" type="checkbox" value="web-devloper" checked />Web Developer</label>
+        <label for="data-scientist"><input id="data-scientist" name="checkbox" type="checkbox" value="data-scientist" />Data Scientist</label>
+      </fieldset>
+      <fieldset>
+        <label for="bio">Any Suggestions:
+          <textarea id="bio" rows="3" cols="30"></textarea>
+        </label>
+      </fieldset>
+      <fieldset>
+        <input id="submit" type="submit" value="submit" />
+      </fieldset>
+    </form>
+  </body>
+</html>
